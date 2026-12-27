@@ -5,7 +5,7 @@ build/
 gradle-app.setting
 .gradletasknamecache
 
-# Kotlin / JVM
+# JVM
 *.class
 *.jar
 *.war
@@ -32,7 +32,7 @@ Thumbs.db
 *.tar
 docker-compose.override.yml
 
-# Kubernetes / Helm (секреты и локальные артефакты)
+# Kubernetes / Helm
 *.kubeconfig
 kubeconfig
 secrets.yaml

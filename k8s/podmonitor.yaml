@@ -1,0 +1,18 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PodMonitor
+metadata:
+  name: javasenttest-podmonitor
+  namespace: monitoring
+  labels:
+    release: monitoring
+spec:
+  selector:
+    matchLabels:
+      app: javasenttest
+  namespaceSelector:
+    matchNames:
+      - default
+  podMetricsEndpoints:
+    - portNumber: 8080
+      path: /actuator/prometheus
+      interval: 15s
